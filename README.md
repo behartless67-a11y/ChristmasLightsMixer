@@ -8,23 +8,30 @@ Real-time audio-reactive Christmas light controller that syncs LED patterns to m
 - **Multiple Zones**: Control different areas independently (windows, garage, trees, etc.)
 - **Dynamic Patterns**: Wave, pulse, sparkle, and rainbow effects
 - **Audio Reactive**: Patterns respond to beats and energy levels
+- **FM Radio Broadcasting**: Broadcast music to car radios! 📻 (Optional add-on)
 - **Scalable**: Start with a small test setup, scale to 400+ feet
 - **Web Interface Ready**: Architecture supports web control (coming soon)
 
 ## Hardware Requirements
 
-### Budget Testing Setup (~$100-150)
+### Budget Testing Setup (~$52-112)
 
-**Minimum to get started:**
-- Raspberry Pi 4 (2GB) or Pi Zero 2 W - $15-45
-- WS2812B LED Strip (5m/16ft, 150 LEDs) - $15-25
-- 5V 10A Power Supply - $15
-- Logic Level Shifter (3.3V to 5V) - $2
-- MicroSD Card (32GB) - $8
-- Breadboard + Jumper Wires - $10
-- USB Audio Interface (optional, for better audio) - $8
+**Minimum to get started (using existing Pi 3):**
+- WS2812B LED Strip (5m/16ft, 150 LEDs) - $18-22
+- 5V 10A Power Supply - $14
+- Logic Level Shifter (3.3V to 5V) - $7
+- Breadboard + Jumper Wires - $13
 
-**Total: ~$103-133**
+**LED System Total: ~$52-56**
+
+**Optional FM Radio Add-On (+$60):**
+- FM Transmitter (0.5W Fail-Safe) - $45
+- Audio Splitter - $8
+- RCA Cable - $7
+
+**Complete System with FM Radio: ~$112-116** 📻
+
+See [SHOPPING_CART.md](SHOPPING_CART.md) for direct buy links!
 
 ### Full Scale Setup (400ft)
 

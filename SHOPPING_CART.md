@@ -75,13 +75,33 @@ Quick reference for purchasing everything you need for your Christmas Light Musi
 
 ## 💰 Total Cost Summary
 
+### Core LED System
+
 | Item | Price | Link |
 |------|-------|------|
 | LED Strip (5m, 150 LEDs) | $18-22 | [Amazon](https://www.amazon.com/BTF-LIGHTING-WS2812B5M30LB65-BTF-LIGHTING-WS2812B-IC-RGB-5050SMD-Pure-Gold-Individual-Addressable-LED-Strip-High-Quality-16-4FT-150LED-30LED-m-Flexible-Full-Color-IP65-DC5V-for-DIY-Chasing-Color-Project-No-Adapter-or-Controller/dp/B01CDTEDZI) |
 | Power Supply (5V 10A) | $14 | [Amazon](https://www.amazon.com/ALITOVE-Converter-100-240V-Transformer-5-5x2-5mm/dp/B0852HL336) |
 | Logic Level Shifter (10pk) | $7 | [Amazon](https://www.amazon.com/HiLetgo-Channels-Converter-Bi-Directional-3-3V-5V/dp/B07F7W91LC) |
 | Jumper Wire Kit | $13 | [Amazon](https://www.amazon.com/WayinTop-Preformed-Breadboard-Solderless-Prototyping/dp/B07PTYBFDT) |
-| **TOTAL** | **$52-56** | |
+| **LED SYSTEM TOTAL** | **$52-56** | |
+
+### FM Radio Add-On (Optional)
+
+| Item | Price | Link |
+|------|-------|------|
+| FM Transmitter (Recommended) | $45 | [Amazon](https://www.amazon.com/Bundle-Deal-Fail-Safe-Transmitter-Antenna/dp/B0038HXQ76) |
+| Audio Splitter | $8 | [Amazon](https://www.amazon.com/UGREEN-Splitter-Extension-Earphone-Compatible/dp/B00LM0ZGK6) |
+| RCA Cable (if needed) | $7 | [Amazon](https://www.amazon.com/Guy-Tech-3-5mm-Audio-Raspberry-Configuration/dp/B0CP8CWC6G) |
+| **FM RADIO TOTAL** | **$60** | |
+
+### Complete System
+
+| Configuration | Total Cost |
+|---------------|------------|
+| **LED Lights Only** | **$52-56** |
+| **LEDs + FM Radio (Budget)** | **$85-89** |
+| **LEDs + FM Radio (Recommended)** | **$112-116** ⭐ |
+| **LEDs + FM Radio (Premium)** | **$132-136** |
 
 **Saved by using your Pi 3:** $45-65
 
@@ -97,11 +117,16 @@ Quick reference for purchasing everything you need for your Christmas Light Musi
 
 ## 🎯 Quick Copy/Paste Shopping
 
-**Amazon Search Terms:**
+**Core LED System:**
 1. `BTF-LIGHTING WS2812B 5m 150 LED IP65`
 2. `ALITOVE 5V 10A power supply`
 3. `HiLetgo logic level converter 10pcs`
 4. `WayinTop jumper wire kit breadboard`
+
+**FM Radio Add-On:**
+5. `Fail-Safe FM transmitter 0.5W` OR `Retekess TR508`
+6. `UGREEN 3.5mm audio splitter`
+7. `RCA to 3.5mm cable raspberry pi`
 
 ---
 
@@ -115,7 +140,87 @@ Quick reference for purchasing everything you need for your Christmas Light Musi
 
 ---
 
-## 🔧 Optional Items (Buy Later if Needed)
+## 📻 FM RADIO ADD-ON (Optional but AWESOME!)
+
+**Broadcast music to car radios!** Let neighbors tune in and hear the music! 🚗🎵
+
+See [FM_RADIO_SETUP.md](FM_RADIO_SETUP.md) for complete guide.
+
+### 5. FM Transmitter - $25-50 (CHOOSE ONE)
+
+**Budget Option ($25):**
+- **Retekess TR508 FM Transmitter**
+- Range: 300-500 feet
+- Good for your street
+- 🔗 [Buy on Amazon](https://www.amazon.com/Retekess-Wireless-Broadcast-Transmitter-Station/dp/B088KLF8DJ) - **$25**
+
+**Recommended ($45):**
+- **Fail-Safe 0.5W FM Transmitter with Antenna Kit**
+- Range: 1000+ feet
+- Dual mode (0.5W or 0.1W)
+- Professional quality
+- 🔗 [Buy on Amazon](https://www.amazon.com/Bundle-Deal-Fail-Safe-Transmitter-Antenna/dp/B0038HXQ76) - **$45**
+
+**Premium ($65):**
+- **Fail-Safe 1W FM Transmitter**
+- Range: Up to 1 mile
+- Toggle 0.1W to 1.0W power
+- Best for neighborhoods
+- 🔗 [Buy on Amazon](https://www.amazon.com/Fail-Safe-Long-Range-Transmitter-SDA-01A/dp/B003VZU41G) - **$65**
+
+---
+
+### 6. Audio Splitter - $8
+
+**UGREEN 3.5mm Audio Splitter**
+- Splits audio to beat detector AND FM transmitter
+- Gold-plated connectors
+- 8 inches long
+
+🔗 **Amazon Link:** https://www.amazon.com/UGREEN-Splitter-Extension-Earphone-Compatible/dp/B00LM0ZGK6 - **$8**
+
+**Specs:**
+- 1 male → 2 female 3.5mm
+- Oxygen-free copper wires
+- 24K gold-plated
+- Perfect for dual output
+
+**Search Terms:** "UGREEN 3.5mm audio splitter"
+
+---
+
+### 7. RCA to 3.5mm Cable - $7 (if needed for your FM transmitter)
+
+**Guy-Tech AV Cable for Raspberry Pi**
+
+🔗 **Amazon Link:** https://www.amazon.com/Guy-Tech-3-5mm-Audio-Raspberry-Configuration/dp/B0CP8CWC6G - **$7**
+
+**Specs:**
+- 3.5mm to 3 RCA (red, white, yellow)
+- 5 feet long
+- Gold-plated connectors
+- For transmitters with RCA input
+
+**Search Terms:** "RCA to 3.5mm cable raspberry pi"
+
+---
+
+## 💰 FM Radio Add-On Cost Summary
+
+| Setup | Components | Total Cost |
+|-------|-----------|------------|
+| **Budget** | Retekess + Splitter | **$33** |
+| **Recommended** | Fail-Safe 0.5W + Splitter + Cable | **$60** |
+| **Premium** | Fail-Safe 1W + Splitter + Cable | **$80** |
+
+**Complete System with FM Radio:**
+- LED Setup: $52
+- FM Radio (Recommended): $60
+- **Total: $112** 🎄📻
+
+---
+
+## 🔧 Other Optional Items (Buy Later if Needed)
 
 **For Outdoor Installation:**
 - Weatherproof project box (~$10-15)
@@ -126,6 +231,10 @@ Quick reference for purchasing everything you need for your Christmas Light Musi
 - MicroSD card 32GB (~$8) - if you don't have one
 - HDMI cable for Pi (~$6) - if setting up with monitor
 - USB keyboard/mouse (~$15) - if setting up with monitor
+
+**For the FM Radio Sign:**
+- Poster board + markers (~$5)
+- OR laminated printed sign (~$10)
 
 ---
 

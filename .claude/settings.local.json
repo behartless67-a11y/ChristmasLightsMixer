@@ -4,7 +4,10 @@
       "Bash(dir:*)",
       "Bash(git init:*)",
       "Bash(git remote add:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nInitial commit: Christmas Light Music Sync\n\nComplete audio-reactive LED control system with:\n- Real-time beat detection and audio analysis\n- Multi-zone LED control (windows, garage, trees)\n- 4 built-in patterns (wave, pulse, sparkle, rainbow)\n- Raspberry Pi 3/4 support with simulation mode\n- Comprehensive documentation and setup guides\n- Testing scripts for audio and LED hardware\n\nReady for $52 hardware purchase and deployment.\n\n🎄 Generated with Claude Code\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git branch:*)",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
