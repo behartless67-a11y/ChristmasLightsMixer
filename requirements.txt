@@ -1,0 +1,21 @@
+# Core dependencies for Christmas Light Music Sync
+
+# Audio processing
+numpy>=1.24.0
+scipy>=1.10.0
+pyaudio>=0.2.13
+aubio>=0.4.9
+
+# LED control (Raspberry Pi)
+# rpi_ws281x>=5.0.0  # Uncomment when running on Raspberry Pi
+
+# Configuration
+pyyaml>=6.0
+
+# Optional: Web interface
+fastapi>=0.104.0
+uvicorn>=0.24.0
+websockets>=12.0
+
+# Development/Testing
+pytest>=7.4.0

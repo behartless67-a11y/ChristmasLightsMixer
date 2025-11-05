@@ -1,0 +1,53 @@
+# Christmas Light Music Sync Configuration
+
+# Audio Settings
+audio:
+  sample_rate: 44100
+  buffer_size: 2048
+  # Capture device (null = system default)
+  device: null
+
+# Beat Detection Settings
+beat_detection:
+  # Sensitivity: 0.0 (least sensitive) to 2.0 (most sensitive)
+  sensitivity: 1.0
+  # Minimum time between beats in seconds
+  min_beat_interval: 0.1
+
+# LED Settings
+leds:
+  # LED type: ws2812b, ws2811, sk6812, etc.
+  type: ws2812b
+  # GPIO pin on Raspberry Pi (use 18 for PWM, or 10/21 for SPI)
+  gpio_pin: 18
+  # Global brightness (0-255)
+  brightness: 128
+
+# Zone Configuration
+zones:
+  - name: "Window Outline"
+    start_led: 0
+    end_led: 50
+    default_pattern: "wave"
+    color_scheme: ["#FF0000", "#00FF00", "#FFFFFF"]
+
+  - name: "Garage Outline"
+    start_led: 50
+    end_led: 100
+    default_pattern: "pulse"
+    color_scheme: ["#0000FF", "#FFFFFF", "#FFD700"]
+
+  - name: "Trees"
+    start_led: 100
+    end_led: 150
+    default_pattern: "sparkle"
+    color_scheme: ["#FF0000", "#00FF00", "#FFFFFF", "#FFD700"]
+
+# Pattern Settings
+patterns:
+  # How reactive patterns are to beats (0.0 - 1.0)
+  beat_reactivity: 0.8
+  # Base animation speed (updates per second)
+  base_speed: 30
+  # Whether patterns should synchronize across zones on beats
+  sync_on_beat: true
